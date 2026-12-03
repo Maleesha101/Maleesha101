@@ -103,7 +103,7 @@
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
 - ☁️ Build strong foundations in AWS Cloud Security
 - 🔑 Develop practical IAM and least-privilege skills
