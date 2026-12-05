@@ -20,7 +20,7 @@
 - 🛡️ Exploring AWS security, IAM, cloud networking, and infrastructure hardening
 - ⚙️ Building automation workflows and security tooling
 - 🏴 Active in CTFs, cybersecurity projects, and hands-on security labs
-- 🧩 Organizer of **MEDUSA 2.0** Inter-University CTF Competition
+- 🧩 Project Manager of **MEDUSA 2.0** Inter-University CTF Competition
 
 > **I enjoy understanding how systems and infrastructure are built, how they fail, and how to secure them.**
 
